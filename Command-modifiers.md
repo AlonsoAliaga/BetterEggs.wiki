@@ -28,7 +28,7 @@ Available modifiers are:
 - Run as player.
 ### [CONSOLE]
 - Run command as console. CAUTION!\
-Default one, if not specified, command will be run as player.
+Default one, if not specified, command will be run as console.
 ### [CHAT]
 - Makes the player send a message. If command starts with slash, it will be taken as a command.\
 Not recommended to use slash, use [PLAYER] instead.
