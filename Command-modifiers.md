@@ -1,4 +1,4 @@
-# Commands placeholders 💎
+# Commands placeholders 💎 (🔰 Since 0.9-BETA)
 You'll find information actions available for formats.\
 PlaceholderAPI is available in all of them except the ones related to SOUNDS or FIREWORK.\
 \
