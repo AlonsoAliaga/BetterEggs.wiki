@@ -33,6 +33,14 @@ There is only one command: **/bettereggs**\
 **Description:** Check eggs status.\
 **Permission:** bettereggs.admin
 
+### /bettereggs dropatlocation (🔰 Since 0.9-BETA)
+**Description:** Drop an egg in certain location. (Might fail if location is not loaded)\
+**Permission:** bettereggs.admin
+
+### /bettereggs dropateplayer (🔰 Since 0.9-BETA)
+**Description:** Drop an egg in player location. (Ground)\
+**Permission:** bettereggs.admin
+
 ### /bettereggs reload
 **Description:** Reload some configuration. (Restart recommended).\
 **Permission:** bettereggs.admin
